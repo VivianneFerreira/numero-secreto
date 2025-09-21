@@ -1,0 +1,47 @@
+# 🎮 Jogo do Número Secreto
+
+Um jogo interativo desenvolvido em **JavaScript, HTML e CSS**, onde o usuário deve adivinhar um número secreto gerado aleatoriamente entre **1 e 10**.  
+O projeto também utiliza a **Web Speech API**, que transforma as mensagens em áudio, tornando a experiência mais acessível e dinâmica.
+
+---
+
+## ✨ Funcionalidades
+
+- 🔢 Gera um **número secreto aleatório** a cada rodada.
+- 📉 Exibe dicas se o chute é **maior ou menor** que o número secreto.
+- ⏱️ Conta o número de **tentativas até o acerto**.
+- 🔄 Permite **reiniciar o jogo** após a vitória.
+- 🗣️ Usa a **Web Speech API** para narrar as mensagens exibidas.
+- 📱 Interface responsiva e estilizada com **CSS moderno**.
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+- **HTML5** → Estrutura do jogo.
+- **CSS3** → Estilização e responsividade.
+- **JavaScript (ES6)** → Lógica do jogo e manipulação da DOM.
+- **Web Speech API** → Narração das mensagens exibidas.
+
+---
+
+## 📂 Estrutura do Projeto
+
+📁 projeto-numero-secreto
+│-- index.html # Estrutura principal da página
+│-- style.css # Estilos do jogo
+│-- app.js # Lógica do jogo
+│-- 📁 img # Imagens utilizadas no layout
+
+---
+
+## ▶️ Como Executar
+
+1. **Clone o repositório** ou baixe os arquivos:
+   ```bash
+   git clone https://github.com/seu-usuario/projeto-numero-secreto.git
+
+   ```
+2. Abra o arquivo index.html no navegador.
+3. Escolha um número entre 1 e 10 e clique em Chutar.
+4. Continue jogando até acertar ou clique em Novo jogo para recomeçar.
